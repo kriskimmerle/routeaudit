@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "routeaudit"
+version = "0.1.0"
+description = "Python web framework route security auditor — find missing auth, CORS issues, SQL injection, debug mode. Zero deps."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Kris Kimmerle"}]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+keywords = ["flask", "fastapi", "django", "security", "routes", "audit", "cors", "auth"]
+
+[project.scripts]
+routeaudit = "routeaudit:main"
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/routeaudit"
+Repository = "https://github.com/kriskimmerle/routeaudit"
